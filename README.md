@@ -41,6 +41,7 @@
 | 🌐 **内容全网分发** | [**`multi-platform-distribution`**](skills/multi-platform-distribution/) | 一键将标准 Markdown 适配转换为 Telegram、知乎、微信公众号、Twitter/X、QQ 专属格式 | 多平台内容分发 / 自媒体 |
 | 🚀 **社交媒体发布** | [**BulkPublish Social Media Content Skills**](https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills) | 审核后将内容适配、排期并通过 BulkPublish API / MCP 发布到支持的社交渠道 | 审核优先的多平台发布 |
 | 🤖 **智能体任务编排** | [**YYLO Agent Task Skills**](https://github.com/yylo-dev/yylo-skills) | 为 AI 编码智能体提供带验证边界的任务编排技能包：Kanban 任务管理、任务规划、单任务执行循环，以及 Wiki 知识、工作流与证据 Records | Claude Code / Codex / Pi 编码智能体 |
+| 🏥 **循证健康与营养** | [**Health Vietnam Clinical & Nutrition Skills**](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills) | 5 个循证健康与临床计算技能（医学问答、化验单解读、WHO 亚太营养规划、母婴睡眠、东南亚 15 语导航），附带免认证远程 MCP（`https://healthvietnam.com/mcp`）与 16 个核心（网页共 41 个）临床工具，仅供科普参考 | Claude Code / Hermes / OpenClaw / Cursor |
 | 🧠 **记忆与系统架构**| [**`agent-system-design`**](skills/agent-system-design/)<br>[**`tiered-memory`**](skills/tiered-memory/) | 业内前沿的四层分层记忆架构设计（核心注入 + 详细笔记 + 历史检索 + 语义缓存） | Agent 系统设计 / 记忆治理 |
 | ☁️ **边缘云与网络** | [**`cloudflare-fullstack-ops`**](skills/cloudflare-fullstack-ops/)<br>[**`cloudflare-worker-api-proxy`**](skills/cloudflare-worker-api-proxy/) | CF Pages/Workers/D1/R2/KV 全栈运维 + 零成本自建 OpenAI-compatible 代理 | Serverless / API 中转 |
 | 💻 **Linux 基础设施**| [**`vps-bootstrap`**](skills/vps-bootstrap/) | 新 Linux VPS 一键硬件巡检、三网回程测试、BBR+FQ 加速与 UFW/Fail2ban 安全基线加固 | 服务器开箱 / 运维初始化 |
